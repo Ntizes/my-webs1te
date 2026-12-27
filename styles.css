@@ -9,8 +9,8 @@ body {
 
 /* Header */
 header {
-    background-color: #1e293b;
-    color: #ffffff;
+    background-color: #e2e8f0; 
+    color: #000000;           
     padding: 30px 20px;
 }
 
@@ -25,7 +25,7 @@ header {
 }
 
 #profile-photo {
-     width: 140px;
+    width: 140px;
     height: 140px;
     border-radius: 50%;
     border: 3px solid #38bdf8;
@@ -58,7 +58,7 @@ header {
 }
 
 .main-navigation a:hover {
-     color: #38bdf8;
+    color: #38bdf8;
 }
 
 /* Main content */
@@ -85,7 +85,7 @@ section {
 
 /* Lists */
 ul {
-   line-height: 1.6;
+    line-height: 1.6;
 }
 
 /* Tables */
@@ -104,3 +104,4 @@ footer {
     padding: 15px;
     margin-top: 30px;
 }
+
